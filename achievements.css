@@ -1,0 +1,26 @@
+/* Scoped training cards; use existing portfolio theme tokens. */
+#education .achievement-layout { grid-template-columns: minmax(0,1fr); }
+#education .achievement-section { padding: clamp(18px,3vw,30px); }
+#education .achievement-section:hover { transform: none; border-color: var(--line); }
+#education .achievement-section > .section-icon { color: var(--accent); }
+#education .achievement-section > h3 { font-size: clamp(19px,2.5vw,25px); }
+#education .achievement-intro { color: var(--muted); margin: 8px 0 24px; }
+.achievement-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 15px; }
+.achievement-card { min-width: 0; display:flex; flex-direction:column; align-items:flex-start; gap: 8px; padding: 19px; border: 1px solid var(--line); border-radius: 15px; background: var(--bg); transition: transform .25s,border-color .25s,box-shadow .25s; }
+.achievement-card:hover,.achievement-card:focus-within { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 10px 30px var(--glow); }
+.achievement-top { display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%; margin-bottom: 8px; }
+.achievement-icon { display:grid; place-items:center; width:49px; height:49px; flex-shrink:0; border:1px solid var(--line); border-radius:13px; background:var(--soft); color:var(--accent); }
+.achievement-icon svg { width:26px; height:26px; animation: achievement-float 4s ease-in-out infinite; animation-delay: var(--achievement-delay,0s); }
+.achievement-mark { display:inline-flex; align-items:center; gap:5px; color:#e8bd65; background:#d5a34414; border:1px solid #d5a34439; border-radius:30px; padding:4px 9px; font-size:10px; font-weight:750; letter-spacing:.2px; white-space:nowrap; }
+html[data-theme=light] .achievement-mark { color:#805300; background:#fff4da; border-color:#ead49c; }
+.achievement-mark svg { width:15px; height:15px; }
+.achievement-category { color:var(--accent); font-size:10px; font-weight:750; letter-spacing:1px; text-transform:uppercase; overflow-wrap:anywhere; }
+.achievement-card h4 { font-size:16px; line-height:1.4; margin:0; color:var(--text); overflow-wrap:anywhere; }
+#education .achievement-meta { color:var(--muted); font-size:12px; margin:0; }
+.achievement-link { display:inline-flex; align-items:center; gap:6px; margin-top:auto; padding-top:12px; color:var(--accent); font-weight:700; font-size:12px; }
+.achievement-link:hover { text-decoration:underline; }
+.achievement-link svg { width:15px; height:15px; }
+@keyframes achievement-float { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-5px)} }
+@media(max-width:900px) { .achievement-grid {grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media(max-width:560px) { .achievement-grid {grid-template-columns:minmax(0,1fr);} .achievement-card {padding:16px;} }
+@media(prefers-reduced-motion:reduce) { .achievement-icon svg {animation:none;} .achievement-card {transition:none;} .achievement-card:hover,.achievement-card:focus-within {transform:none;} }
