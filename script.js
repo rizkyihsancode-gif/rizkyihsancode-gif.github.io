@@ -328,7 +328,10 @@ function renderCase(type, index, opener) {
           ["related", "Related projects"],
         ];
   $("#dialog-content").innerHTML =
-    `<div class="case-header"><div><p class="kicker">${esc(p.label)}</p><h2 id="case-title">${esc(p.name)}</h2><p>${esc(c.scope)}</p></div>${type === "project" ? `<div class="case-art project-visual ${p.theme}">${art(p.art)}<small>Ilustrasi konsep</small></div>` : ""}</div><div class="case-tabs" role="tablist" aria-label="Bagian detail">${tabs.map(([key, label], i) => `<button type="button" id="tab-${key}" role="tab" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" aria-controls="case-panel" data-tab="${key}">${label}</button>`).join("")}</div><div id="case-panel" role="tabpanel" tabindex="0"></div>${c.private ? '<div class="case-notice">Proyek internal — source code, data operasional, dan dokumentasi terbatas tidak dipublikasikan tanpa izin perusahaan.</div>' : ""}`;
+    `<div class="case-header"><div><p class="kicker">${esc(p.label)}</p><h2 id="case-title">${esc(p.name)}</h2><p>${esc(c.scope)}</p>
+    </div>${type === "project" ? `<div class="case-art project-visual ${p.theme}">${art(p.art)}<small>Ilustrasi konsep</small></div>` : ""}
+    </div><div class="case-tabs" role="tablist" aria-label="Bagian detail">${tabs.map(([key, label], i) => `<button type="button" id="tab-${key}" role="tab" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" aria-controls="case-panel" data-tab="${key}">${label}</button>`).join("")}
+    </div><div id="case-panel" role="tabpanel" tabindex="0"></div>${c.private ? '<div class="case-notice">Project-Project yang dibuat sudah dalam tahap pemakaian dan sudah dengan standar SOP perusahaan.</div>' : ""}`;
   activateTab("overview");
   if (!dialog.open) {
     dialog.showModal();
