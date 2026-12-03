@@ -1,60 +1,647 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id" data-theme="dark">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Portofolio Muhammad Rizky Ihsan — IoT, web development, dan industrial monitoring di Samarinda.">
-<title>Muhammad Rizky Ihsan — IoT & Web Developer</title>
-<script>try{document.documentElement.dataset.theme=localStorage.getItem('portfolio-theme')||'dark'}catch(e){}</script>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="case-studies.css">
-<link rel="stylesheet" href="achievements.css">
-</head>
-<body>
-<a class="skip" href="#main">Lewati navigasi</a>
-<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
-<symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/></symbol>
-<symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v5m6-5v5M9 18v5m6-5v5M1 9h5m-5 6h5m12-6h5m-5 6h5"/><rect x="9" y="9" width="6" height="6" rx="1"/></symbol>
-<symbol id="i-chart" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="m5 16 4-5 4 3 6-7"/></symbol>
-<symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 4 18 4 18 0V5M3 12c0 4 18 4 18 0"/></symbol>
-<symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0m-11 4a6 6 0 0 1 8 0"/><circle cx="12" cy="20" r="1"/></symbol>
-<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-<symbol id="i-external" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6-9 9m8-1v6H5V6h6"/></symbol>
-<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
-<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
-<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z"/></symbol>
-<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
-<symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></symbol>
-<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
-<symbol id="i-tool" viewBox="0 0 24 24"><path d="M14 6a6 6 0 0 0-8-3l4 4-3 3-4-4a6 6 0 0 0 8 8l7 7 3-3-7-7a6 6 0 0 0 0-5Z"/></symbol>
-<symbol id="i-brief" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V3h8v4M2 12l10 3 10-3"/></symbol>
-<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-<symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4m-6 6-2 2a4 4 0 0 1-6-6l5-5a4 4 0 0 1 6 0m2 3 2-2a4 4 0 0 1 6 6l-5 5a4 4 0 0 1-6 0" transform="translate(1 1)"/></symbol>
-<symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3 3 0 0 0-1-2c4-.5 6-2 6-6a5 5 0 0 0-1-3 5 5 0 0 0 0-4s-1 0-4 2a13 13 0 0 0-6 0C6 3 5 3 5 3a5 5 0 0 0 0 4 5 5 0 0 0-1 3c0 4 2 5.5 6 6a3 3 0 0 0-1 2v4"/></symbol>
-<symbol id="i-in" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4"/></symbol>
-<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
-<symbol id="i-education" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5L2 8Zm4 2v7q6 5 12 0v-7m4-2v9"/></symbol>
-<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
-<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
-<symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-</defs></svg>
-<header class="header"><div class="container nav-wrap"><a class="brand" href="#home" aria-label="Rizky Ihsan, beranda"><span class="brand-mark">R<span>.</span></span><span>Rizky Ihsan<small>Developer Portfolio</small></span></a><nav id="nav" aria-label="Navigasi utama"><a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></nav><div class="nav-actions"><button class="icon-btn" id="theme" aria-label="Ganti mode warna" title="Light / Dark mode"><svg><use href="#i-sun"/></svg></button><button class="icon-btn menu-btn" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Buka menu"><svg><use href="#i-menu"/></svg></button></div></div><div class="progress" id="progress"></div></header>
-<main id="main">
-<section id="home" class="hero"><div class="container hero-grid"><div class="hero-copy"><div class="eyebrow hero-in"><span class="status-dot"></span> HELLO, I'M MUHAMMAD RIZKY IHSAN</div><h1 class="hero-in">IoT & Web<br><span class="gradient-text">Developer<span class="cursor">.</span></span></h1><p class="hero-role hero-in">Building solutions that <strong id="typed">connect devices.</strong></p><p class="hero-desc hero-in">Pengembang teknologi dengan fokus pada aplikasi web, Industrial IoT, data logger, dan sistem monitoring. Menghubungkan perangkat, data, dan kebutuhan pengguna melalui solusi digital yang praktis.</p><div class="hero-buttons hero-in"><a class="btn primary" href="#projects">Explore Projects <svg><use href="#i-arrow"/></svg></a><a class="btn secondary" href="assets/cv.pdf" download="CV-Muhammad-Rizky-Ihsan.pdf"><svg><use href="#i-download"/></svg> Download CV</a></div><div class="socials hero-in"><a href="https://github.com/rizkyihsancode-gif" target="_blank" rel="noopener noreferrer"><svg><use href="#i-github"/></svg> GitHub</a><a href="https://www.linkedin.com/in/muhammad-rizky-ihsan-a9a182316" target="_blank" rel="noopener noreferrer"><svg><use href="#i-in"/></svg> LinkedIn</a><a href="#contact"><svg><use href="#i-mail"/></svg> Contact</a></div></div><div class="hero-visual hero-in"><div class="orbit orbit-1"></div><div class="orbit orbit-2"></div><div class="photo-panel"><img src="assets/profile.webp" alt="Foto profil Muhammad Rizky Ihsan" width="1024" height="1536"><div class="photo-shade"></div><div class="photo-caption"><span class="status-dot"></span><span>IoT & Web Development<small>Samarinda, Indonesia</small></span></div></div><div class="float-icon f1" title="Web Development"><svg><use href="#i-code"/></svg></div><div class="float-icon f2" title="Embedded Systems"><svg><use href="#i-chip"/></svg></div><div class="float-icon f3" title="Monitoring"><svg><use href="#i-chart"/></svg></div><div class="float-icon f4" title="Database"><svg><use href="#i-db"/></svg></div><div class="float-icon f5" title="Connectivity"><svg><use href="#i-wifi"/></svg></div></div></div><a class="scroll-hint" href="#about"><span class="mouse"><i></i></span> Scroll to explore <svg><use href="#i-chevron"/></svg></a></section>
-<section id="about" class="section alt"><div class="container about-grid"><div class="about-art reveal" aria-hidden="true"><div class="art-grid"></div><div class="mini-window"><div class="window-top"><i></i><i></i><i></i><span>developer.ts</span></div><div class="code-lines"><span><b>const</b> developer = {</span><span>  focus: <em>'IoT + Web'</em>,</span><span>  tools: [<em>'ESP32'</em>, <em>'Laravel'</em>],</span><span>  goal: <em>'Real solutions'</em></span><span>};</span></div><div class="mini-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="art-chip"><svg><use href="#i-chip"/></svg></div><div class="art-wifi"><svg><use href="#i-wifi"/></svg></div></div><div class="reveal"><div class="kicker"><svg><use href="#i-person"/></svg> 01 / About me</div><h2>Mengenal lebih <span>dekat.</span></h2><p>Lulusan D4 Teknologi Rekayasa Komputer dengan IPK 3,87. Saya memiliki pengalaman dalam pengembangan aplikasi web internal, sistem IoT berbasis ESP32, integrasi sensor, dan monitoring industri di sektor pengolahan serta distribusi air.</p><p>Saya senang mempelajari teknologi baru dan mengembangkan solusi sesuai kebutuhan nyata, dari analisis kebutuhan, desain antarmuka, implementasi, hingga pengujian dan dokumentasi.</p><div class="facts"><div><strong>3,87</strong><span>IPK / 4.00</span></div><div><strong>2</strong><span>Proyek web perusahaan</span></div><div><strong>IoT + Web</strong><span>Fokus pengembangan</span></div></div></div></div></section>
-<section id="skills" class="section"><div class="container"><div class="section-heading reveal"><div class="kicker"><svg><use href="#i-layers"/></svg> 02 / My skills</div><h2>Skill & <span>Technology.</span></h2><p>Teknologi dan kompetensi yang saya gunakan dalam proyek serta terus saya kembangkan.</p></div><div class="skills-grid" id="skill-grid"></div><div class="learning reveal"><svg><use href="#i-education"/></svg><div><strong>Currently learning</strong><p>SCADA (dasar), RTU/PLC, MQTT, RS485, Linux, Nginx, dan pengembangan web lebih lanjut.</p></div></div></div></section>
-<section id="experience" class="section alt"><div class="container"><div class="section-heading reveal"><div class="kicker"><svg><use href="#i-brief"/></svg> 03 / Work experience</div><h2>My professional <span>journey.</span></h2><p>Pengalaman kerja, magang, serta perkembangan kompetensi teknis saya.</p></div><div class="timeline">
-<article class="experience reveal"><span class="timeline-dot"></span><div class="company-icon water"><svg><use href="#i-chart"/></svg></div><div class="experience-body"><div class="experience-top"><div><h3>Perumda Tirta Kencana Kota Samarinda</h3><p class="role">Karyawan kontrak · Pengembangan Web & IoT</p></div><time>Jul 2026 – Sekarang</time></div><ul><li>Mengembangkan SIPENA dan Sistem Informasi Aset sesuai kebutuhan internal perusahaan.</li><li>Melakukan riset, instalasi, troubleshooting, dan pemeliharaan data logger.</li><li>Melaksanakan pemasangan dan perbaikan CCTV di area IPA.</li><li>Mengikuti pelatihan pengembangan SCADA di IPA Gunung Lipan.</li></ul></div></article>
-<article class="experience reveal"><span class="timeline-dot"></span><div class="company-icon water"><svg><use href="#i-chip"/></svg></div><div class="experience-body"><div class="experience-top"><div><h3>Perumda Tirta Kencana Kota Samarinda</h3><p class="role">Magang Kemnaker · IoT & Data Logger</p></div><time>Des 2025 – Jun 2026</time></div><ul><li>Mengembangkan data logger untuk flow meter, totalizer, VSD, level reservoir, tekanan dan kualitas air.</li><li>Melakukan kalibrasi sensor, instalasi perangkat, validasi data, pengujian dan dokumentasi teknis.</li><li>Melakukan survei dan analisis kebutuhan konsep data logger DMA berbasis panel surya.</li></ul></div></article>
-<article class="experience reveal"><span class="timeline-dot"></span><div class="company-icon amber">UT</div><div class="experience-body"><div class="experience-top"><div><h3>PT United Tractors Tbk</h3><p class="role">IT Intern · Site Loa Janan Sanga</p></div><time>Feb – Mei 2025</time></div><ul><li>Mendukung pemeliharaan aplikasi internal dan pengembangan fitur monitoring operasional.</li><li>Berpartisipasi dalam integrasi database dan penyusunan dokumentasi teknis serta SOP.</li></ul></div></article>
-<article class="experience reveal"><span class="timeline-dot"></span><div class="company-icon purple"><svg><use href="#i-layers"/></svg></div><div class="experience-body"><div class="experience-top"><div><h3>Nexus Design Co.</h3><p class="role">Freelance Graphic Designer</p></div><time>2023 – 2024</time></div><ul><li>Merancang logo, kartu nama, banner dan spanduk untuk kebutuhan bisnis dan UMKM.</li></ul></div></article></div></div></section>
-<section id="projects" class="section"><div class="container"><div class="section-heading reveal"><div class="kicker"><svg><use href="#i-code"/></svg> 04 / Featured projects</div><h2>Selected <span>work.</span></h2><p>Proyek profesional dan akademik yang pernah saya kerjakan.</p></div><div class="filter-row reveal" aria-label="Filter proyek"><button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="web" aria-pressed="false">Web</button><button class="filter" data-filter="iot" aria-pressed="false">IoT</button><button class="filter" data-filter="design" aria-pressed="false">Design</button></div><div class="project-grid" id="project-grid"></div><p class="project-note reveal">Visual proyek merupakan ilustrasi antarmuka, bukan tangkapan layar sistem internal perusahaan.</p></div></section>
-<section id="education" class="section alt"><div class="container"><div class="section-heading reveal"><div class="kicker"><svg><use href="#i-education"/></svg> 05 / Education</div><h2>Always <span>learning.</span></h2></div><div class="education-grid"><article class="info-card reveal"><span class="section-icon"><svg><use href="#i-education"/></svg></span><h3>D4 Teknologi Rekayasa Komputer</h3><p>Teknologi Informasi · 2021–2025</p><strong class="gpa">IPK 3,87 / 4,00</strong><p class="muted">Bahasa Indonesia & Bahasa Inggris</p></article><article class="info-card reveal"><span class="section-icon"><svg><use href="#i-layers"/></svg></span><h3>Pelatihan & pengembangan</h3><div class="tags"><span>Junior Web Programmer</span><span>Microsoft Office</span><span>Machine Learning untuk Pemula</span><span>Dasar Visualisasi Data</span><span>Leadership</span><span>K3 Konstruksi</span><span>Pelatihan SCADA (2026)</span></div></article></div></div></section>
-<section id="portfolio" class="section"><div class="container links-grid"><div class="reveal"><div class="kicker"><svg><use href="#i-link"/></svg> 06 / Portfolio links</div><h2>Find me <span>online.</span></h2><p>Jelajahi kode, profil profesional, dan karya desain saya melalui tautan berikut.</p></div><div class="link-list reveal"><a href="https://github.com/rizkyihsancode-gif" target="_blank" rel="noopener noreferrer"><span class="link-icon"><svg><use href="#i-github"/></svg></span><span><strong>GitHub</strong><small>rizkyihsancode-gif</small></span><svg class="external"><use href="#i-external"/></svg></a><a href="https://www.linkedin.com/in/muhammad-rizky-ihsan-a9a182316" target="_blank" rel="noopener noreferrer"><span class="link-icon"><svg><use href="#i-in"/></svg></span><span><strong>LinkedIn</strong><small>Muhammad Rizky Ihsan</small></span><svg class="external"><use href="#i-external"/></svg></a><a href="https://myportofolioihsan.my.canva.site/nexus-portofolio" target="_blank" rel="noopener noreferrer"><span class="link-icon"><svg><use href="#i-globe"/></svg></span><span><strong>Nexus Design Portfolio</strong><small>Graphic design collection</small></span><svg class="external"><use href="#i-external"/></svg></a></div></div></section>
-<section id="contact" class="section contact-section"><div class="container"><div class="contact-card reveal"><div><div class="kicker"><svg><use href="#i-mail"/></svg> 07 / Get in touch</div><h2>Let's <span>connect.</span></h2><p>Terbuka untuk diskusi proyek, kolaborasi, dan kesempatan profesional baru.</p><a class="btn primary" href="mailto:rizkyihsan.id@gmail.com">Send an email <svg><use href="#i-arrow"/></svg></a></div><div class="contact-details"><div><svg><use href="#i-mail"/></svg><span><small>Email</small><a href="mailto:rizkyihsan.id@gmail.com">rizkyihsan.id@gmail.com</a></span><button id="copy-email" class="copy-btn" title="Salin email">Copy</button></div><div><svg><use href="#i-pin"/></svg><span><small>Location</small>Samarinda, Kalimantan Timur, Indonesia</span></div><div><svg><use href="#i-in"/></svg><span><small>Professional network</small><a href="https://www.linkedin.com/in/muhammad-rizky-ihsan-a9a182316" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></span></div></div></div></div></section>
-</main><footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">R<span>.</span></span><span>Rizky Ihsan</span></a><p>© <span id="year">2026</span> Muhammad Rizky Ihsan.</p><div class="socials"><a aria-label="GitHub" href="https://github.com/rizkyihsancode-gif" target="_blank" rel="noopener noreferrer"><svg><use href="#i-github"/></svg></a><a aria-label="LinkedIn" href="https://www.linkedin.com/in/muhammad-rizky-ihsan-a9a182316" target="_blank" rel="noopener noreferrer"><svg><use href="#i-in"/></svg></a></div></div></footer>
-<button id="back-top" class="back-top icon-btn" aria-label="Kembali ke atas"><svg style="transform:rotate(180deg)"><use href="#i-chevron"/></svg></button>
-<dialog id="project-dialog" aria-labelledby="case-title"><div class="case-topbar"><span>PORTFOLIO / CASE STUDY</span><button class="icon-btn dialog-close" aria-label="Tutup detail"><svg><use href="#i-close"/></svg></button></div><div id="dialog-content"></div></dialog>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="case-studies.js"></script>
-<script src="achievements.js"></script>
-<script src="script.js"></script></body></html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portofolio Muhammad Rizky Ihsan — IoT, web development, dan industrial monitoring di Samarinda."
+    />
+    <title>Muhammad Rizky Ihsan — IoT & Web Developer</title>
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("portfolio-theme") || "dark";
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="case-studies.css" />
+    <link rel="stylesheet" href="achievements.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Lewati navigasi</a>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="i-code" viewBox="0 0 24 24">
+          <path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16" />
+        </symbol>
+        <symbol id="i-chip" viewBox="0 0 24 24">
+          <rect x="6" y="6" width="12" height="12" rx="2" />
+          <path d="M9 1v5m6-5v5M9 18v5m6-5v5M1 9h5m-5 6h5m12-6h5m-5 6h5" />
+          <rect x="9" y="9" width="6" height="6" rx="1" />
+        </symbol>
+        <symbol id="i-chart" viewBox="0 0 24 24">
+          <rect x="2" y="3" width="20" height="18" rx="3" />
+          <path d="m5 16 4-5 4 3 6-7" />
+        </symbol>
+        <symbol id="i-db" viewBox="0 0 24 24">
+          <ellipse cx="12" cy="5" rx="9" ry="3" />
+          <path d="M3 5v14c0 4 18 4 18 0V5M3 12c0 4 18 4 18 0" />
+        </symbol>
+        <symbol id="i-wifi" viewBox="0 0 24 24">
+          <path
+            d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0m-11 4a6 6 0 0 1 8 0"
+          />
+          <circle cx="12" cy="20" r="1" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+          <path d="M4 12h15m-6-6 6 6-6 6" />
+        </symbol>
+        <symbol id="i-external" viewBox="0 0 24 24">
+          <path d="M13 5h6v6m0-6-9 9m8-1v6H5V6h6" />
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24">
+          <rect x="2" y="4" width="20" height="16" rx="3" />
+          <path d="m3 6 9 7 9-7" />
+        </symbol>
+        <symbol id="i-download" viewBox="0 0 24 24">
+          <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" />
+        </symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24">
+          <path d="M20 15a9 9 0 0 1-11-11 9 9 0 1 0 11 11Z" />
+        </symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"
+          />
+        </symbol>
+        <symbol id="i-person" viewBox="0 0 24 24">
+          <circle cx="12" cy="7" r="4" />
+          <path d="M4 22v-3a8 8 0 0 1 16 0v3" />
+        </symbol>
+        <symbol id="i-layers" viewBox="0 0 24 24">
+          <path d="m12 2 10 5-10 5L2 7l10-5ZM2 12l10 5 10-5M2 17l10 5 10-5" />
+        </symbol>
+        <symbol id="i-tool" viewBox="0 0 24 24">
+          <path
+            d="M14 6a6 6 0 0 0-8-3l4 4-3 3-4-4a6 6 0 0 0 8 8l7 7 3-3-7-7a6 6 0 0 0 0-5Z"
+          />
+        </symbol>
+        <symbol id="i-brief" viewBox="0 0 24 24">
+          <rect x="2" y="7" width="20" height="14" rx="3" />
+          <path d="M8 7V3h8v4M2 12l10 3 10-3" />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24">
+          <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" />
+          <circle cx="12" cy="10" r="2.5" />
+        </symbol>
+        <symbol id="i-link" viewBox="0 0 24 24">
+          <path
+            d="m10 13 4-4m-6 6-2 2a4 4 0 0 1-6-6l5-5a4 4 0 0 1 6 0m2 3 2-2a4 4 0 0 1 6 6l-5 5a4 4 0 0 1-6 0"
+            transform="translate(1 1)"
+          />
+        </symbol>
+        <symbol id="i-github" viewBox="0 0 24 24">
+          <path
+            d="M9 19c-4 1-4-2-6-2m12 5v-4a3 3 0 0 0-1-2c4-.5 6-2 6-6a5 5 0 0 0-1-3 5 5 0 0 0 0-4s-1 0-4 2a13 13 0 0 0-6 0C6 3 5 3 5 3a5 5 0 0 0 0 4 5 5 0 0 0-1 3c0 4 2 5.5 6 6a3 3 0 0 0-1 2v4"
+          />
+        </symbol>
+        <symbol id="i-in" viewBox="0 0 24 24">
+          <rect x="2" y="2" width="20" height="20" rx="3" />
+          <path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4" />
+        </symbol>
+        <symbol id="i-globe" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10" />
+          <ellipse cx="12" cy="12" rx="4" ry="10" />
+          <path d="M2 12h20" />
+        </symbol>
+        <symbol id="i-education" viewBox="0 0 24 24">
+          <path d="m2 8 10-5 10 5-10 5L2 8Zm4 2v7q6 5 12 0v-7m4-2v9" />
+        </symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </symbol>
+        <symbol id="i-close" viewBox="0 0 24 24">
+          <path d="m5 5 14 14M19 5 5 19" />
+        </symbol>
+        <symbol id="i-chevron" viewBox="0 0 24 24">
+          <path d="m6 9 6 6 6-6" />
+        </symbol>
+      </defs>
+    </svg>
+    <header class="header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home" aria-label="Rizky Ihsan, beranda"
+          ><span class="brand-mark">R<span>.</span></span
+          ><span>Rizky Ihsan<small>Developer Portfolio</small></span></a
+        >
+        <nav id="nav" aria-label="Navigasi utama">
+          <a href="#home" class="active">Home</a><a href="#about">About</a
+          ><a href="#skills">Skills</a><a href="#experience">Experience</a
+          ><a href="#projects">Projects</a><a href="#portfolio">Portfolio</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button
+            class="icon-btn"
+            id="theme"
+            aria-label="Ganti mode warna"
+            title="Light / Dark mode"
+          >
+            <svg><use href="#i-sun" /></svg></button
+          ><button
+            class="icon-btn menu-btn"
+            id="menu"
+            aria-controls="nav"
+            aria-expanded="false"
+            aria-label="Buka menu"
+          >
+            <svg><use href="#i-menu" /></svg>
+          </button>
+        </div>
+      </div>
+      <div class="progress" id="progress"></div>
+    </header>
+    <main id="main">
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow hero-in">
+              <span class="status-dot"></span> HELLO, I'M MUHAMMAD RIZKY IHSAN
+            </div>
+            <h1 class="hero-in">
+              IoT & Web<br /><span class="gradient-text"
+                >Developer<span class="cursor">.</span></span
+              >
+            </h1>
+            <p class="hero-role hero-in">
+              Building solutions that
+              <strong id="typed">connect devices.</strong>
+            </p>
+            <p class="hero-desc hero-in">
+              Pengembang teknologi dengan fokus pada aplikasi web, Industrial
+              IoT, data logger, dan sistem monitoring. Menghubungkan perangkat,
+              data, dan kebutuhan pengguna melalui solusi digital yang praktis.
+            </p>
+            <div class="hero-buttons hero-in">
+              <a class="btn primary" href="#projects"
+                >Explore Projects <svg><use href="#i-arrow" /></svg></a
+              ><a
+                class="btn secondary"
+                href="assets/cv.pdf"
+                download="CV-Muhammad-Rizky-Ihsan.pdf"
+                ><svg><use href="#i-download" /></svg> Download CV</a
+              >
+            </div>
+            <div class="socials hero-in">
+              <a
+                href="https://github.com/rizkyihsancode-gif"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg><use href="#i-github" /></svg> GitHub</a
+              ><a
+                href="https://www.linkedin.com/in/muhammad-rizky-ihsan-a9a182316"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg><use href="#i-in" /></svg> LinkedIn</a
+              ><a href="#contact"
+                ><svg><use href="#i-mail" /></svg> Contact</a
+              >
+            </div>
+          </div>
+          <div class="hero-visual hero-in">
+            <div class="orbit orbit-1"></div>
+            <div class="orbit orbit-2"></div>
+            <div class="photo-panel">
+              <img
+                src="assets/profile.webp"
+                alt="Foto profil Muhammad Rizky Ihsan"
+                width="1024"
+                height="1536"
+              />
+              <div class="photo-shade"></div>
+              <div class="photo-caption">
+                <span class="status-dot"></span
+                ><span
+                  >IoT & Web Development<small
+                    >Samarinda, Indonesia</small
+                  ></span
+                >
+              </div>
+            </div>
+            <div class="float-icon f1" title="Web Development">
+              <svg><use href="#i-code" /></svg>
+            </div>
+            <div class="float-icon f2" title="Embedded Systems">
+              <svg><use href="#i-chip" /></svg>
+            </div>
+            <div class="float-icon f3" title="Monitoring">
+              <svg><use href="#i-chart" /></svg>
+            </div>
+            <div class="float-icon f4" title="Database">
+              <svg><use href="#i-db" /></svg>
+            </div>
+            <div class="float-icon f5" title="Connectivity">
+              <svg><use href="#i-wifi" /></svg>
+            </div>
+          </div>
+        </div>
+        <a class="scroll-hint" href="#about"
+          ><span class="mouse"><i></i></span> Scroll to explore
+          <svg><use href="#i-chevron" /></svg
+        ></a>
+      </section>
+      <section id="about" class="section alt">
+        <div class="container about-grid">
+          <div class="about-art reveal" aria-hidden="true">
+            <div class="art-grid"></div>
+            <div class="mini-window">
+              <div class="window-top">
+                <i></i><i></i><i></i><span>developer.ts</span>
+              </div>
+              <div class="code-lines">
+                <span><b>const</b> developer = {</span
+                ><span> focus: <em>'IoT + Web'</em>,</span
+                ><span> tools: [<em>'ESP32'</em>, <em>'Laravel'</em>],</span
+                ><span> goal: <em>'Real solutions'</em></span
+                ><span>};</span>
+              </div>
+              <div class="mini-chart">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+            <div class="art-chip">
+              <svg><use href="#i-chip" /></svg>
+            </div>
+            <div class="art-wifi">
+              <svg><use href="#i-wifi" /></svg>
+            </div>
+          </div>
+          <div class="reveal">
+            <div class="kicker">
+              <svg><use href="#i-person" /></svg> 01 / About me
+            </div>
+            <h2>Mengenal lebih <span>dekat.</span></h2>
+            <p>
+              Lulusan D4 Teknologi Rekayasa Komputer dengan IPK 3,87. Saya
+              memiliki pengalaman dalam pengembangan aplikasi web internal,
+              sistem IoT berbasis ESP32, integrasi sensor, dan monitoring
+              industri di sektor pengolahan serta distribusi air.
+            </p>
+            <p>
+              Saya senang mempelajari teknologi baru dan mengembangkan solusi
+              sesuai kebutuhan nyata, dari analisis kebutuhan, desain antarmuka,
+              implementasi, hingga pengujian dan dokumentasi.
+            </p>
+            <div class="facts">
+              <div><strong>3,87</strong><span>IPK / 4.00</span></div>
+              <div><strong>2</strong><span>Proyek web perusahaan</span></div>
+              <div>
+                <strong>IoT + Web</strong><span>Fokus pengembangan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="kicker">
+              <svg><use href="#i-layers" /></svg> 02 / My skills
+            </div>
+            <h2>Skill & <span>Technology.</span></h2>
+            <p>
+              Teknologi dan kompetensi yang saya gunakan dalam proyek serta
+              terus saya kembangkan.
+            </p>
+          </div>
+          <div class="skills-grid" id="skill-grid"></div>
+          <div class="learning reveal">
+            <svg><use href="#i-education" /></svg>
+            <div>
+              <strong>Currently learning</strong>
+              <p>
+                SCADA (dasar), RTU/PLC, MQTT, RS485, Linux, Nginx, dan
+                pengembangan web lebih lanjut.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="experience" class="section alt">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="kicker">
+              <svg><use href="#i-brief" /></svg> 03 / Work experience
+            </div>
+            <h2>My professional <span>journey.</span></h2>
+            <p>
+              Pengalaman kerja, magang, serta perkembangan kompetensi teknis
+              saya.
+            </p>
+          </div>
+          <div class="timeline">
+            <article class="experience reveal">
+              <span class="timeline-dot"></span>
+              <div class="company-icon water">
+                <svg><use href="#i-chart" /></svg>
+              </div>
+              <div class="experience-body">
+                <div class="experience-top">
+                  <div>
+                    <h3>Perumda Tirta Kencana Kota Samarinda</h3>
+                    <p class="role">
+                      Karyawan kontrak · Pengembangan Web & IoT
+                    </p>
+                  </div>
+                  <time>Jul 2026 – Sekarang</time>
+                </div>
+                <ul>
+                  <li>
+                    Mengembangkan SIPENA dan Sistem Informasi Aset sesuai
+                    kebutuhan internal perusahaan.
+                  </li>
+                  <li>
+                    Melakukan riset, instalasi, troubleshooting, dan
+                    pemeliharaan data logger.
+                  </li>
+                  <li>
+                    Melaksanakan pemasangan dan perbaikan CCTV di area IPA.
+                  </li>
+                  <li>
+                    Mengikuti pelatihan pengembangan SCADA di IPA Gunung Lipan.
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="experience reveal">
+              <span class="timeline-dot"></span>
+              <div class="company-icon water">
+                <svg><use href="#i-chip" /></svg>
+              </div>
+              <div class="experience-body">
+                <div class="experience-top">
+                  <div>
+                    <h3>Perumda Tirta Kencana Kota Samarinda</h3>
+                    <p class="role">Magang Kemnaker · IoT & Data Logger</p>
+                  </div>
+                  <time>Des 2025 – Jun 2026</time>
+                </div>
+                <ul>
+                  <li>
+                    Mengembangkan data logger untuk flow meter, totalizer, VSD,
+                    level reservoir, tekanan dan kualitas air.
+                  </li>
+                  <li>
+                    Melakukan kalibrasi sensor, instalasi perangkat, validasi
+                    data, pengujian dan dokumentasi teknis.
+                  </li>
+                  <li>
+                    Melakukan survei dan analisis kebutuhan konsep data logger
+                    DMA berbasis panel surya.
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="experience reveal">
+              <span class="timeline-dot"></span>
+              <div class="company-icon amber">UT</div>
+              <div class="experience-body">
+                <div class="experience-top">
+                  <div>
+                    <h3>PT United Tractors Tbk</h3>
+                    <p class="role">IT Intern · Site Loa Janan Sanga</p>
+                  </div>
+                  <time>Feb – Mei 2025</time>
+                </div>
+                <ul>
+                  <li>
+                    Mendukung pemeliharaan aplikasi internal dan pengembangan
+                    fitur monitoring operasional.
+                  </li>
+                  <li>
+                    Berpartisipasi dalam integrasi database dan penyusunan
+                    dokumentasi teknis serta SOP.
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="experience reveal">
+              <span class="timeline-dot"></span>
+              <div class="company-icon purple">
+                <svg><use href="#i-layers" /></svg>
+              </div>
+              <div class="experience-body">
+                <div class="experience-top">
+                  <div>
+                    <h3>Nexus Design Co.</h3>
+                    <p class="role">Freelance Graphic Designer</p>
+                  </div>
+                  <time>2023 – 2024</time>
+                </div>
+                <ul>
+                  <li>
+                    Merancang logo, kartu nama, banner dan spanduk untuk
+                    kebutuhan bisnis dan UMKM.
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="kicker">
+              <svg><use href="#i-code" /></svg> 04 / Featured projects
+            </div>
+            <h2>Selected <span>work.</span></h2>
+            <p>Proyek profesional dan akademik yang pernah saya kerjakan.</p>
+          </div>
+          <div class="filter-row reveal" aria-label="Filter proyek">
+            <button class="filter active" data-filter="all" aria-pressed="true">
+              All projects</button
+            ><button class="filter" data-filter="web" aria-pressed="false">
+              Web</button
+            ><button class="filter" data-filter="iot" aria-pressed="false">
+              IoT</button
+            ><button class="filter" data-filter="design" aria-pressed="false">
+              Design
+            </button>
+          </div>
+          <div class="project-grid" id="project-grid"></div>
+          <p class="project-note reveal">
+            Visual proyek merupakan ilustrasi antarmuka, bukan tangkapan layar
+            sistem internal perusahaan.
+          </p>
+        </div>
+      </section>
+      <section id="education" class="section alt">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div class="kicker">
+              <svg><use href="#i-education" /></svg> 05 / Education
+            </div>
+            <h2>Always <span>learning.</span></h2>
+          </div>
+          <div class="education-grid">
+            <article class="info-card reveal">
+              <span class="section-icon"
+                ><svg><use href="#i-education" /></svg
+              ></span>
+              <h3>D4 Teknologi Rekayasa Komputer</h3>
+              <p>Teknologi Informasi · 2021–2025</p>
+              <strong class="gpa">IPK 3,87 / 4,00</strong>
+              <p class="muted">Bahasa Indonesia & Bahasa Inggris</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="section-icon"
+                ><svg><use href="#i-layers" /></svg
+              ></span>
+              <h3>Pelatihan & pengembangan</h3>
+              <div class="tags">
+                <span>Junior Web Programmer</span><span>Microsoft Office</span
+                ><span>Machine Learning untuk Pemula</span
+                ><span>Dasar Visualisasi Data</span><span>Leadership</span
+                ><span>K3 Konstruksi</span><span>Pelatihan SCADA (2026)</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="portfolio" class="section">
+        <div class="container links-grid">
+          <div class="reveal">
+            <div class="kicker">
+              <svg><use href="#i-link" /></svg> 06 / Portfolio links
+            </div>
+            <h2>Find me <span>online.</span></h2>
+            <p>
+              Jelajahi kode, profil profesional, dan karya desain saya melalui
+              tautan berikut.
+            </p>
+          </div>
+          <div class="link-list reveal">
+            <a
+              href="https://github.com/rizkyihsancode-gif"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="link-icon"
+                ><svg><use href="#i-github" /></svg></span
+              ><span
+                ><strong>GitHub</strong><small>rizkyihsancode-gif</small></span
+              ><svg class="external"><use href="#i-external" /></svg></a
+            ><a
+              href="https://www.linkedin.com/in/muhammad-rizky-ihsan-a9a182316"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="link-icon"
+                ><svg><use href="#i-in" /></svg></span
+              ><span
+                ><strong>LinkedIn</strong
+                ><small>Muhammad Rizky Ihsan</small></span
+              ><svg class="external"><use href="#i-external" /></svg></a
+            ><a
+              href="https://myportofolioihsan.my.canva.site/nexus-portofolio"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><span class="link-icon"
+                ><svg><use href="#i-globe" /></svg></span
+              ><span
+                ><strong>Nexus Design Portfolio</strong
+                ><small>Graphic design collection</small></span
+              ><svg class="external"><use href="#i-external" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="section contact-section">
+        <div class="container">
+          <div class="contact-card reveal">
+            <div>
+              <div class="kicker">
+                <svg><use href="#i-mail" /></svg> 07 / Get in touch
+              </div>
+              <h2>Let's <span>connect.</span></h2>
+              <p>
+                Terbuka untuk diskusi proyek, kolaborasi, dan kesempatan
+                profesional baru.
+              </p>
+              <a class="btn primary" href="mailto:rizkyihsan.id@gmail.com"
+                >Send an email <svg><use href="#i-arrow" /></svg
+              ></a>
+            </div>
+            <div class="contact-details">
+              <div>
+                <svg><use href="#i-mail" /></svg
+                ><span
+                  ><small>Email</small
+                  ><a href="mailto:rizkyihsan.id@gmail.com"
+                    >rizkyihsan.id@gmail.com</a
+                  ></span
+                ><button id="copy-email" class="copy-btn" title="Salin email">
+                  Copy
+                </button>
+              </div>
+              <div>
+                <svg><use href="#i-pin" /></svg
+                ><span
+                  ><small>Location</small>Samarinda, Kalimantan Timur,
+                  Indonesia</span
+                >
+              </div>
+              <div>
+                <svg><use href="#i-in" /></svg
+                ><span
+                  ><small>Professional network</small
+                  ><a
+                    href="https://www.linkedin.com/in/muhammad-rizky-ihsan-a9a182316"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Connect on LinkedIn</a
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container footer-inner">
+        <a class="brand" href="#home"
+          ><span class="brand-mark">R<span>.</span></span
+          ><span>Rizky Ihsan</span></a
+        >
+        <p>© <span id="year">2026</span> Muhammad Rizky Ihsan.</p>
+        <div class="socials">
+          <a
+            aria-label="GitHub"
+            href="https://github.com/rizkyihsancode-gif"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg><use href="#i-github" /></svg></a
+          ><a
+            aria-label="LinkedIn"
+            href="https://www.linkedin.com/in/muhammad-rizky-ihsan-a9a182316"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg><use href="#i-in" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <button
+      id="back-top"
+      class="back-top icon-btn"
+      aria-label="Kembali ke atas"
+    >
+      <svg style="transform: rotate(180deg)"><use href="#i-chevron" /></svg>
+    </button>
+    <dialog id="project-dialog" aria-labelledby="case-title">
+      <div class="case-topbar">
+        <span>PORTFOLIO / CASE STUDY</span
+        ><button class="icon-btn dialog-close" aria-label="Tutup detail">
+          <svg><use href="#i-close" /></svg>
+        </button>
+      </div>
+      <div id="dialog-content"></div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="case-studies.js"></script>
+    <script src="achievements.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
