@@ -283,7 +283,11 @@ const experienceStudies = [
     ],
     related: [],
     media: media("united-tractors", [
-      ["activity", "Kegiatan magang", "Foto yang diizinkan perusahaan"],
+      [
+        "dokumentasi_ut.webp",
+        "Kegiatan magang",
+        "Foto yang diizinkan perusahaan",
+      ],
       [
         "dokumentasi_ut.webp",
         "Dokumentasi teknis",
