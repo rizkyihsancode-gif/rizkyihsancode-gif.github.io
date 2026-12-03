@@ -285,13 +285,14 @@ const experienceStudies = [
     media: media("united-tractors", [
       [
         "dokumentasi_ut.webp",
-        "Kegiatan magang",
-        "Foto yang diizinkan perusahaan",
+        "Kegiatan magang Pembuatan Aplikasi UTrack",
+        "Dokumentasi Pembuatan Aplikasi UTrack berbasis IoT",
+        true,
       ],
       [
-        "dokumentasi_ut.webp",
-        "Dokumentasi teknis",
-        "Gunakan versi yang aman dipublikasikan",
+        "dokumentasi_ut2.webp",
+        "Kegiatan magang Pembuatan Aplikasi EZTagihan",
+        "Dokumentasi Pembuatan Aplikasi EZTagihan untuk operasional vendor",
         true,
       ],
     ]),
