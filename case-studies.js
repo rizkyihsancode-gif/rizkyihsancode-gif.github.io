@@ -1,12 +1,25 @@
 /* Edit this file to add approved documentation. No actual internal photos are bundled. */
+
 "use strict";
+
+// ==========================================================
+// HELPER DOKUMENTASI
+// ==========================================================
+
 const media = (folder, names) =>
-  names.map(([file, title, desc, published = false]) => ({
-    src: `assets/documentation/${folder}/${file}.webp`,
-    title,
-    desc,
-    published,
-  }));
+  names.map(([file, title, desc, published = false]) => {
+    const filename = /\.(webp|jpg|jpeg|png|gif|svg)$/i.test(file)
+      ? file
+      : `${file}.webp`;
+
+    return {
+      src: `assets/documentation/${folder}/${filename}`,
+      title,
+      desc,
+      published,
+    };
+  });
+
 const caseStudies = [
   {
     scope: "Proyek internal · Akses terbatas",
