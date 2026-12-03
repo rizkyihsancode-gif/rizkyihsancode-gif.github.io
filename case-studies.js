@@ -285,9 +285,10 @@ const experienceStudies = [
     media: media("united-tractors", [
       ["activity", "Kegiatan magang", "Foto yang diizinkan perusahaan"],
       [
-        "documentation",
+        "dokumentasi_ut.webp",
         "Dokumentasi teknis",
         "Gunakan versi yang aman dipublikasikan",
+        true,
       ],
     ]),
     private: true,
